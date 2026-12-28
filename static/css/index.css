@@ -749,5 +749,53 @@ a:focus {
   }
 }
 
+.paper-header .publication-authors { margin-bottom: .65rem; }
+.paper-header .publication-title { text-wrap: balance; }
+.paper-header .eql-cntrb { color: #596880; }
+.fieldgen-teaser { margin: 1rem auto; padding: 0 1.25rem; }
+.fieldgen-teaser img { width: 100%; max-width: 850px; border-radius: 8px; box-shadow: var(--shadow-lg); }
+.fieldgen-teaser figcaption { margin-top: .75rem; font-size: .95rem; }
+@media (max-width: 480px) {
+  .paper-header .publication-title.title { font-size: clamp(1.45rem, 6.8vw, 1.85rem) !important; }
+  .paper-header .publication-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .5rem;
+  }
+  .paper-header .link-block { margin: 0; }
+  .paper-header .link-block .button { margin: 0 !important; padding: 0 .5rem !important; }
+  .paper-header .publication-authors + .publication-authors.is-size-5 { font-size: .88rem !important; }
+}
+.paper-header .publication-authors + .publication-authors { font-size: 1rem !important; }
 
-
+/* Paper overview and the full, always-visible author abstract. */
+.paper-header .hero-body { padding: 2.25rem 1rem .5rem; }
+.paper-header .publication-title.title { margin-bottom: 1.25rem !important; }
+.paper-intro, .paper-abstract {
+  width: min(calc(100% - 3rem), 60rem);
+  margin: 0 auto;
+  line-height: 1.65;
+  color: #344256;
+}
+.paper-intro { text-align: center; margin-bottom: 1.5rem; }
+.paper-intro h2, .paper-abstract h2 {
+  font-size: 1.28rem;
+  font-weight: 700;
+  color: #202d40;
+  line-height: 1.35;
+  text-wrap: balance;
+  margin: 0 0 .5rem;
+}
+.paper-intro p, .paper-abstract p { margin: 0; }
+.paper-intro > p { text-wrap: pretty; }
+.paper-abstract { margin: 1rem auto 2rem; border-top: 1px solid #dfe6ed; padding-top: 1rem; }
+.paper-abstract h2 { text-align: center; }
+#BibTeX pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+#BibTeX code { white-space: inherit; }
+@media (max-width: 768px) {
+  .paper-header .hero-body { padding-top: 1.5rem; }
+  .paper-intro, .paper-abstract { width: calc(100% - 2.5rem); }
+  .paper-intro p { text-align: left; }
+  .paper-intro h2 { font-size: 1.12rem; }
+  #BibTeX pre { padding: 1rem !important; font-size: .78rem !important; }
+}

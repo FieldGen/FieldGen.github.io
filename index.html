@@ -4,40 +4,30 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   
-  <!-- Primary Meta Tags -->
-  <meta name="title" content="FieldGen: From Teleoperated Pre-Manipulation Trajectories to Field-Guided Data Generation">
-  <meta name="description" content="A field-guided framework for scalable robotic manipulation data collection with minimal human involvement, achieving superior performance over pure teleoperation.">
-  <meta name="keywords" content="robotic manipulation, data generation, teleoperation, field-guided control, end-to-end learning, embodied AI, manipulation policies">
-  <meta name="author" content="Wenhao Wang, Kehe Ye, Xinyu Zhou, Tianxing Chen, Cao Min, Qiaoming Zhu, Xiaokang Yang, Yongjian Shen, Yang Yang, Maoqing Yao, Yao Mu">
+  <title>FieldGen: From Teleoperated Pre-Manipulation Trajectories to Field-Guided Data Generation | Robot Manipulation</title>
+  <link rel="canonical" href="https://fieldgen.github.io/">
+  <meta name="description" content="FieldGen generates diverse reaching trajectories for real-world robot manipulation from a few teleoperated demonstrations and real wrist-camera images.">
+  <meta name="keywords" content="real-world robot manipulation, reaching trajectories, teleoperation, pre-manipulation field, data generation, imitation learning">
+  <meta name="author" content="Wenhao Wang, Kehe Ye, Xinyu Zhou, Tianxing Chen, Cao Min, Qiaoming Zhu, Xiaokang Yang, Ping Luo, Yongjian Shen, Yang Yang, Maoqing Yao, Yao Mu">
   <meta name="robots" content="index, follow">
-  <meta name="language" content="English">
-  
-  <!-- Open Graph / Facebook -->
+
+  <!-- Link previews -->
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="FieldGen Research">
+  <meta property="og:site_name" content="FieldGen">
   <meta property="og:title" content="FieldGen: From Teleoperated Pre-Manipulation Trajectories to Field-Guided Data Generation">
-  <meta property="og:description" content="A field-guided framework for scalable robotic manipulation data collection with minimal human involvement, achieving superior performance over pure teleoperation.">
-  <meta property="og:url" content="https://fieldgen.github.io">
-  <meta property="og:image" content="https://fieldgen.github.io/static/images/social_preview.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="FieldGen - Research Preview">
-  <meta property="article:published_time" content="2025-01-01T00:00:00.000Z">
-  <meta property="article:author" content="Wenhao Wang">
-  <meta property="article:section" content="Research">
-  <meta property="article:tag" content="robotic manipulation">
-  <meta property="article:tag" content="data generation">
-
-  <!-- Twitter -->
+  <meta property="og:description" content="FieldGen generates diverse reaching trajectories for real-world robot manipulation from a few teleoperated demonstrations and real wrist-camera images.">
+  <meta property="og:url" content="https://fieldgen.github.io/">
+  <meta property="og:image" content="https://fieldgen.github.io/static/images/teaser.jpg">
+  <meta property="og:image:width" content="1892">
+  <meta property="og:image:height" content="746">
+  <meta property="og:image:alt" content="FieldGen pairs wrist-camera observations with generated reaching actions for robot manipulation.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@FieldGenResearch">
-  <meta name="twitter:creator" content="@FieldGenResearch">
   <meta name="twitter:title" content="FieldGen: From Teleoperated Pre-Manipulation Trajectories to Field-Guided Data Generation">
-  <meta name="twitter:description" content="A field-guided framework for scalable robotic manipulation data collection with minimal human involvement, achieving superior performance over pure teleoperation.">
-  <meta name="twitter:image" content="https://fieldgen.github.io/static/images/social_preview.png">
-  <meta name="twitter:image:alt" content="FieldGen - Research Preview">
+  <meta name="twitter:description" content="FieldGen generates diverse reaching trajectories for real-world robot manipulation from a few teleoperated demonstrations and real wrist-camera images.">
+  <meta name="twitter:image" content="https://fieldgen.github.io/static/images/teaser.jpg">
+  <meta name="twitter:image:alt" content="FieldGen pairs wrist-camera observations with generated reaching actions for robot manipulation.">
 
-  <!-- Academic/Research Specific -->
+  <!-- Preprint metadata -->
   <meta name="citation_title" content="FieldGen: From Teleoperated Pre-Manipulation Trajectories to Field-Guided Data Generation">
   <meta name="citation_author" content="Wang, Wenhao">
   <meta name="citation_author" content="Ye, Kehe">
@@ -46,14 +36,16 @@
   <meta name="citation_author" content="Min, Cao">
   <meta name="citation_author" content="Zhu, Qiaoming">
   <meta name="citation_author" content="Yang, Xiaokang">
+  <meta name="citation_author" content="Luo, Ping">
   <meta name="citation_author" content="Shen, Yongjian">
   <meta name="citation_author" content="Yang, Yang">
   <meta name="citation_author" content="Yao, Maoqing">
   <meta name="citation_author" content="Mu, Yao">
-  <meta name="citation_publication_date" content="2025">
-  <meta name="citation_conference_title" content="Under Review">
-  <meta name="citation_pdf_url" content="https://fieldgen.github.io/static/pdfs/FieldGen.pdf">
-  
+  <meta name="citation_publication_date" content="2025/10/23">
+  <meta name="citation_arxiv_id" content="2510.20774">
+  <meta name="citation_doi" content="10.48550/arXiv.2510.20774">
+  <meta name="citation_pdf_url" content="https://fieldgen.github.io/FieldGen-v3.pdf">
+
   <!-- Additional SEO -->
   <meta name="theme-color" content="#2563eb">
   <meta name="msapplication-TileColor" content="#2563eb">
@@ -64,13 +56,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://ajax.googleapis.com">
-  <link rel="preconnect" href="https://documentcloud.adobe.com">
   <link rel="preconnect" href="https://cdn.jsdelivr.net">
 
 
-  <!-- TODO: Replace with your paper title and authors -->
-  <title>FieldGen: From Teleoperated Pre-Manipulation Trajectories to Field-Guided Data Generation | Robotics Research</title>
-  
   <!-- Favicon and App Icons (minimal change to JPG) -->
   <link rel="icon" type="image/jpeg" href="static/images/icon.jpg">
   <link rel="apple-touch-icon" href="static/images/icon.jpg">
@@ -82,14 +70,12 @@
   <!-- Non-critical CSS - Load asynchronously -->
   <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   
   <!-- Fallback for browsers that don't support preload -->
   <noscript>
     <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
     <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   </noscript>
   
@@ -98,101 +84,43 @@
   
   <!-- Defer non-critical JavaScript -->
   <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script defer src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
   <script defer src="static/js/fontawesome.all.min.js"></script>
   <script defer src="static/js/bulma-carousel.min.js"></script>
   <script defer src="static/js/bulma-slider.min.js"></script>
   <script defer src="static/js/index.js"></script>
   
-  <!-- Structured Data for Academic Papers -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ScholarlyArticle",
+    "@id": "https://doi.org/10.48550/arXiv.2510.20774",
     "headline": "FieldGen: From Teleoperated Pre-Manipulation Trajectories to Field-Guided Data Generation",
-    "description": "A field-guided framework for scalable robotic manipulation data collection with minimal human involvement, achieving superior performance over pure teleoperation.",
+    "description": "FieldGen generates diverse reaching trajectories for real-world robot manipulation from a few teleoperated demonstrations and real wrist-camera images.",
+    "abstract": "Large-scale and diverse datasets are vital for training robust robotic manipulation policies, yet existing data collection methods struggle to balance scale, diversity, and quality. Simulation offers scalability but suffers from sim-to-real gaps, while teleoperation yields high-quality demonstrations with limited diversity and high labor cost. We introduce FieldGen, a field-guided data generation framework that enables scalable, diverse, and high-quality real-world data collection with minimal human supervision. FieldGen decomposes manipulation into two stages: a pre-manipulation phase, allowing trajectory diversity, and a fine manipulation phase requiring expert precision. Human demonstrations capture key contact and pose information, after which an attraction field automatically generates diverse trajectories converging to successful configurations. This decoupled design combines scalable trajectory diversity with precise supervision. Moreover, FieldGen-Reward augments generated data with reward annotations to further enhance policy learning. Experiments demonstrate that policies trained with FieldGen achieve higher success rates and improved stability compared to teleoperation-based baselines, while significantly reducing human effort in long-term real-world data collection. Webpage is available at https://fieldgen.github.io/.",
     "author": [
-      {
-        "@type": "Person",
-        "name": "Wenhao Wang",
-        "affiliation": {
-          "@type": "Organization",
-          "name": "AgiBot"
-        }
-      },
-      {
-        "@type": "Person",
-        "name": "Kehe Ye",
-        "affiliation": {
-          "@type": "Organization",
-          "name": "AgiBot, Lumina Group"
-        }
-      },
-      {
-        "@type": "Person",
-        "name": "Xinyu Zhou",
-        "affiliation": {
-          "@type": "Organization",
-          "name": "AgiBot"
-        }
-      },
-      {
-        "@type": "Person",
-        "name": "Tianxing Chen",
-        "affiliation": {
-          "@type": "Organization",
-          "name": "HKU MMLab, Lumina Group"
-        }
-      },
-      {
-        "@type": "Person",
-        "name": "Yao Mu",
-        "affiliation": {
-          "@type": "Organization",
-          "name": "SJTU"
-        }
-      }
+      {"@type": "Person", "name": "Wenhao Wang", "affiliation": [{"@type": "Organization", "name": "AgiBot"}]},
+      {"@type": "Person", "name": "Kehe Ye", "affiliation": [{"@type": "Organization", "name": "AgiBot"}, {"@type": "Organization", "name": "Lumina Group"}]},
+      {"@type": "Person", "name": "Xinyu Zhou", "affiliation": [{"@type": "Organization", "name": "AgiBot"}, {"@type": "Organization", "name": "School of Computer Science and Technology, Soochow University"}]},
+      {"@type": "Person", "name": "Tianxing Chen", "affiliation": [{"@type": "Organization", "name": "HKU"}, {"@type": "Organization", "name": "Lumina Group"}]},
+      {"@type": "Person", "name": "Cao Min", "affiliation": [{"@type": "Organization", "name": "School of Computer Science and Technology, Soochow University"}]},
+      {"@type": "Person", "name": "Qiaoming Zhu", "affiliation": [{"@type": "Organization", "name": "School of Computer Science and Technology, Soochow University"}]},
+      {"@type": "Person", "name": "Xiaokang Yang", "affiliation": [{"@type": "Organization", "name": "MoE Key Lab of Artificial Intelligence, AI Institute, SJTU"}]},
+      {"@type": "Person", "name": "Ping Luo", "affiliation": [{"@type": "Organization", "name": "HKU"}]},
+      {"@type": "Person", "name": "Yongjian Shen", "affiliation": [{"@type": "Organization", "name": "AgiBot"}]},
+      {"@type": "Person", "name": "Yang Yang", "affiliation": [{"@type": "Organization", "name": "AgiBot"}]},
+      {"@type": "Person", "name": "Maoqing Yao", "affiliation": [{"@type": "Organization", "name": "AgiBot"}]},
+      {"@type": "Person", "name": "Yao Mu", "affiliation": [{"@type": "Organization", "name": "MoE Key Lab of Artificial Intelligence, AI Institute, SJTU"}, {"@type": "Organization", "name": "Shanghai AI Laboratory"}]}
     ],
-    "datePublished": "2025-01-01",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Under Review"
-    },
-    "url": "https://fieldgen.github.io",
-    "image": "https://fieldgen.github.io/static/images/social_preview.png",
-    "keywords": ["robotic manipulation", "data generation", "teleoperation", "field-guided control", "embodied AI"],
-    "abstract": "Large-scale diverse data underpin robust manipulation, yet existing pipelines trade scale, diversity, and quality: simulation scales but leaves sim-to-real gaps; teleoperation is precise but costly and behaviorally narrow. We present FieldGen, a field-guided framework with a two-phase split: a pre-manipulation phase, where trajectory variation is acceptable, and a fine manipulation phase, which requires precise expert demonstration. This decoupling concentrates human effort on contact-critical states while scaling varied real-robot reach data.",
-    "citation": "@article{FieldGen2025, title={FieldGen: From Teleoperated Pre-Manipulation Trajectories to Field-Guided Data Generation}, author={Anonymous Authors}, year={2025}}",
+    "datePublished": "2025-10-23",
+    "dateModified": "2026-12-23",
+    "version": "v3",
+    "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.48550/arXiv.2510.20774"},
+    "url": "https://arxiv.org/abs/2510.20774",
+    "mainEntityOfPage": "https://fieldgen.github.io/",
+    "image": "https://fieldgen.github.io/static/images/teaser.jpg",
+    "inLanguage": "en",
     "isAccessibleForFree": true,
-    "license": "https://creativecommons.org/licenses/by/4.0/",
-    "mainEntity": {
-      "@type": "WebPage",
-      "@id": "https://fieldgen.github.io"
-    },
-    "about": [
-      {
-        "@type": "Thing",
-        "name": "Robotic Manipulation"
-      },
-      {
-        "@type": "Thing", 
-        "name": "Data Generation"
-      }
-    ]
-  }
-  </script>
-  
-  <!-- Website/Organization Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "FieldGen Research",
-    "url": "https://fieldgen.github.io",
-    "logo": "https://fieldgen.github.io/static/images/favicon.ico",
-    "sameAs": [
-      "https://github.com/FieldGen"
-    ]
+    "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://arxiv.org/pdf/2510.20774v3"}
   }
   </script>
 </head>
@@ -205,7 +133,7 @@
   </button>
 
   <main id="main-content">
-  <section class="hero">
+  <section class="hero paper-header">
     <div class="hero-body">
       <div class="container is-max-widescreen">
         <div class="columns is-centered">
@@ -215,29 +143,29 @@
             </h1>
             <div class="is-size-5 publication-authors">
               <span class="author-block">
-                <a href="#" target="_blank">Wenhao Wang</a><sup>*2</sup>,</span>
+                Wenhao Wang<sup>*2</sup>,</span>
               <span class="author-block">
-                <a href="#" target="_blank">Kehe Ye</a><sup>*2,4</sup>,</span>
+                Kehe Ye<sup>*2,4</sup>,</span>
               <span class="author-block">
-                <a href="#" target="_blank">Xinyu Zhou</a><sup>*2,6</sup>,</span>
+                Xinyu Zhou<sup>*2,6</sup>,</span>
               <span class="author-block">
-                <a href="#" target="_blank">Tianxing Chen</a><sup>*3,4</sup>,</span>
+                Tianxing Chen<sup>*3,4</sup>,</span>
               <span class="author-block">
-                <a href="#" target="_blank">Cao Min</a><sup>6</sup>,</span>
+                Cao Min<sup>6</sup>,</span>
               <span class="author-block">
-                <a href="#" target="_blank">Qiaoming Zhu</a><sup>6</sup>,</span>
+                Qiaoming Zhu<sup>6</sup>,</span>
               <span class="author-block">
-                <a href="#" target="_blank">Xiaokang Yang</a><sup>1</sup>,</span>
+                Xiaokang Yang<sup>1</sup>,</span>
               <span class="author-block">
-                <a href="#" target="_blank">Ping Luo</a><sup>3</sup>,</span>
+                Ping Luo<sup>3</sup>,</span>
               <span class="author-block">
-                <a href="#" target="_blank">Yongjian Shen</a><sup>2</sup>,</span>
+                Yongjian Shen<sup>2</sup>,</span>
               <span class="author-block">
-                <a href="#" target="_blank">Yang Yang</a><sup>2</sup>,</span>
+                Yang Yang<sup>2</sup>,</span>
               <span class="author-block">
-                <a href="#" target="_blank">Maoqing Yao</a><sup>2</sup>,</span>
+                Maoqing Yao<sup>2</sup>,</span>
               <span class="author-block">
-                <a href="#" target="_blank">Yao Mu</a><sup>†1,5</sup></span>
+                Yao Mu<sup>†1,5</sup></span>
             </div>
             <div class="is-size-5 publication-authors" style="margin-top: 10px;">
               <span class="author-block"><sup>1</sup>MoE Key Lab of Artificial Intelligence, AI Institute, SJTU&nbsp;&nbsp;</span>
@@ -255,12 +183,12 @@
             <div class="column has-text-centered">
               <div class="publication-links">
                 <span class="link-block">
-                  <a href="static/pdfs/FieldGen.pdf" target="_blank"
+                  <a href="FieldGen-v3.pdf" title="Read FieldGen (arXiv v3, PDF)" target="_blank"
                   class="external-link button is-normal is-rounded is-dark">
                   <span class="icon">
                     <i class="fas fa-file-pdf"></i>
                   </span>
-                  <span>Paper</span>
+                  <span>Paper (v3)</span>
                   </a>
                 </span>
 
@@ -301,6 +229,11 @@
     </div>
   </section>
 
+<section class="paper-intro" aria-labelledby="research-question">
+  <h2 id="research-question">How can a robot learn to reach from different starting poses with a few demonstrations?</h2>
+  <p>A human demonstrates the precise motion needed for contact. FieldGen uses the Pre-Manipulation Field to generate reaching trajectories from many starting poses and pairs them with real wrist-camera images.</p>
+</section>
+
 <!-- Demo Video -->
 <section class="hero is-small" style="padding-top: 0;">
   <div class="hero-body" style="padding-top: 0;">
@@ -315,32 +248,15 @@
 </section>
 <!-- End Demo Video -->
 
-<!-- Paper abstract -->
-<section class="section hero is-light">
-  <div class="container is-max-desktop">
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-        <h2 class="title is-3">Abstract</h2>
-        
-        <!-- Teaser image in Abstract -->
-        <div class="content has-text-centered" style="margin: 30px 0;">
-          <img src="static/images/teaser.jpg" alt="FieldGen Teaser" style="width: 100%; max-width: 850px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);"/>
-          <p class="subtitle has-text-centered" style="margin-top: 15px; font-size: 0.95rem;">
-            <strong>FieldGen</strong> is a semi-automatic data generation framework that enables scalable collection of diverse, high-quality real-world manipulation data with minimal human involvement.
-          </p>
-        </div>
-        
-        <div class="content has-text-justified">
-          <p>
-            Large-scale diverse data underpin robust manipulation, yet existing pipelines trade scale, diversity, and quality: simulation scales but leaves sim-to-real gaps; teleoperation is precise but costly and behaviorally narrow. We present <strong>FieldGen</strong>, a field-guided framework with a two-phase split: a <strong>pre-manipulation phase</strong>, where trajectory variation is acceptable, and a <strong>fine manipulation phase</strong>, which requires precise expert demonstration. This decoupling concentrates human effort on contact-critical states while scaling varied real-robot reach data. Policies trained on FieldGen data surpass teleoperation baselines in success, require markedly less human labor, and enable stable long-duration collection.
-          </p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- End paper abstract -->
+<figure class="container is-max-desktop has-text-centered fieldgen-teaser">
+  <img src="static/images/teaser.jpg" alt="Examples of FieldGen reaching trajectories and real robot observations">
+  <figcaption>FieldGen combines precise contact demonstrations with automatically generated reaching trajectories.</figcaption>
+</figure>
 
+<section class="paper-abstract" aria-labelledby="abstract-heading">
+  <h2 id="abstract-heading">Abstract</h2>
+  <p>Large-scale and diverse datasets are vital for training robust robotic manipulation policies, yet existing data collection methods struggle to balance scale, diversity, and quality. Simulation offers scalability but suffers from sim-to-real gaps, while teleoperation yields high-quality demonstrations with limited diversity and high labor cost. We introduce FieldGen, a field-guided data generation framework that enables scalable, diverse, and high-quality real-world data collection with minimal human supervision. FieldGen decomposes manipulation into two stages: a pre-manipulation phase, allowing trajectory diversity, and a fine manipulation phase requiring expert precision. Human demonstrations capture key contact and pose information, after which an attraction field automatically generates diverse trajectories converging to successful configurations. This decoupled design combines scalable trajectory diversity with precise supervision. Moreover, FieldGen-Reward augments generated data with reward annotations to further enhance policy learning. Experiments demonstrate that policies trained with FieldGen achieve higher success rates and improved stability compared to teleoperation-based baselines, while significantly reducing human effort in long-term real-world data collection. Webpage is available at https://fieldgen.github.io/.</p>
+</section>
 
 <!-- Method Overview -->
 <section class="hero is-small">
@@ -580,7 +496,7 @@
           Our key insight is that in most manipulation tasks, only the last few action chunks determine success. The earlier approach phase mainly requires directional, low-precision actions, but benefits from wide spatial coverage to prevent OOD behavior. Can we auto-generate the data to cover the whole space? Thus, by synthetically pairing diverse observations with generated goal-directed actions, we can efficiently produce all necessary data for imitation learning.
         </p>
         <p>
-          Luckily, our method is very easy to use. No pipeline, no extra hardware and no heavy codebase. <strong>Simply teleoperate the robot once to manipulate and move the arms around the objects, then run a single Python script—no further action is required for data collection.</strong>
+          To get started, record a contact demonstration and sample wrist-camera views at different arm poses. The generation script pairs each sampled observation with a sequence of reaching actions.
         </p>
       </div>
     </div>
@@ -598,18 +514,35 @@
           <span class="copy-text">Copy</span>
         </button>
       </div>
-      <pre id="bibtex-code"><code>@article{wang2025fieldgen,
-  title={FieldGen: From Teleoperated Pre-Manipulation Trajectories to Field-Guided Data Generation},
-  author={Wang, Wenhao and Ye, Kehe and Zhou, Xinyu and Chen, Tianxing and Min, Cao and Zhu, Qiaoming and Yang, Xiaokang and Shen, Yongjian and Yang, Yang and Yao, Maoqing and others},
-  journal={arXiv preprint arXiv:2510.20774},
-  year={2025}
+      <pre id="bibtex-code"><code>@misc{wang2025fieldgen,
+  title         = {{FieldGen: From Teleoperated Pre-Manipulation Trajectories to Field-Guided Data Generation}},
+  author        = {Wang, Wenhao and
+                   Ye, Kehe and
+                   Zhou, Xinyu and
+                   Chen, Tianxing and
+                   Min, Cao and
+                   Zhu, Qiaoming and
+                   Yang, Xiaokang and
+                   Luo, Ping and
+                   Shen, Yongjian and
+                   Yang, Yang and
+                   Yao, Maoqing and
+                   Mu, Yao},
+  year          = {2025},
+  eprint        = {2510.20774},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  doi           = {10.48550/arXiv.2510.20774},
+  url           = {https://arxiv.org/abs/2510.20774}
 }</code></pre>
     </div>
 </section>
 <!--End BibTex citation -->
 
 
-  <footer class="footer">
+</main>
+
+<footer class="footer">
   <div class="container">
     <div class="columns is-centered">
       <div class="column is-8">
